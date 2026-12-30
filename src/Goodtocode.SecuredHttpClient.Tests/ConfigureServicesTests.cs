@@ -37,7 +37,7 @@ public class ConfigureServicesTests
 
         using var scope = provider.CreateScope();
         var tokenProvider = scope.ServiceProvider.GetRequiredService<IAccessTokenProvider>();
-        Assert.IsInstanceOfType(tokenProvider, typeof(ClientCredentialTokenProvider));
+        Assert.IsInstanceOfType<ClientCredentialTokenProvider>(tokenProvider);
         Assert.IsNotNull(provider.GetRequiredService<IValidateOptions<ClientCredentialOptions>>());
         Assert.IsNotNull(provider.GetRequiredService<TokenHandler>());
 

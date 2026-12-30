@@ -76,14 +76,14 @@ public class TokenHandlerTests
         Assert.AreEqual("token-2", testHandler.LastRequest?.Headers.Authorization?.Parameter);
     }
 
-    private class TestAccessTokenProvider(string token) : IAccessTokenProvider
+    private sealed class TestAccessTokenProvider(string token) : IAccessTokenProvider
     {
         private readonly string _token = token;
 
         public Task<string> GetAccessTokenAsync() => Task.FromResult(_token);
     }
 
-    private class CountingAccessTokenProvider : IAccessTokenProvider
+    private sealed class CountingAccessTokenProvider : IAccessTokenProvider
     {
         public int CallCount { get; private set; }
         public string NextToken { get; set; } = string.Empty;
@@ -95,7 +95,7 @@ public class TokenHandlerTests
         }
     }
 
-    private class TestHandler : DelegatingHandler
+    private sealed class TestHandler : DelegatingHandler
     {
         public HttpRequestMessage? LastRequest;
         protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
