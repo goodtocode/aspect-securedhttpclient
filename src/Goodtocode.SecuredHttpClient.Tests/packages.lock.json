@@ -4,15 +4,15 @@
     "net10.0": {
       "Goodtocode.Assertion": {
         "type": "Direct",
-        "requested": "[1.1.28, )",
-        "resolved": "1.1.28",
-        "contentHash": "lxOS7QpfCM+QFCCrIuZOA1KVf2nVNldbrsSKFbBla2fL05JfzBdS3++D4399ztOPFZysO0d2cWt1ZrLxDU9WOg=="
+        "requested": "[1.2.20, )",
+        "resolved": "1.2.20",
+        "contentHash": "STsTAPG5ynXWxva0V4TRwfbCJztY+hZDu9btKRxwA4qYZU6vwYsMp+IWHubSG5bWsORBTwubobIMDoc1mHpGHw=="
       },
       "Microsoft.CodeAnalysis.NetAnalyzers": {
         "type": "Direct",
-        "requested": "[10.0.100, )",
-        "resolved": "10.0.100",
-        "contentHash": "uj9VuyvqylnNueJfU7u2PkI/hEMpZl8Wg9BXyI0eatNEldU5jDYPdwsM8aDL18+1oLovju25MiqOPaGRBnG72A=="
+        "requested": "[10.0.405, )",
+        "resolved": "10.0.405",
+        "contentHash": "MXqR3RL7WeKOYBpwgnDAzkVNwwbHHRF1SzywZrJ2aGCEni6XPD88DqbHoezjg1wPzPpdBEOXcVlClTaKk7FclQ=="
       },
       "Microsoft.SourceLink.GitHub": {
         "type": "Direct",
@@ -317,15 +317,15 @@
     "net11.0": {
       "Goodtocode.Assertion": {
         "type": "Direct",
-        "requested": "[1.1.28, )",
-        "resolved": "1.1.28",
-        "contentHash": "lxOS7QpfCM+QFCCrIuZOA1KVf2nVNldbrsSKFbBla2fL05JfzBdS3++D4399ztOPFZysO0d2cWt1ZrLxDU9WOg=="
+        "requested": "[1.2.20, )",
+        "resolved": "1.2.20",
+        "contentHash": "STsTAPG5ynXWxva0V4TRwfbCJztY+hZDu9btKRxwA4qYZU6vwYsMp+IWHubSG5bWsORBTwubobIMDoc1mHpGHw=="
       },
       "Microsoft.CodeAnalysis.NetAnalyzers": {
         "type": "Direct",
-        "requested": "[10.0.100, )",
-        "resolved": "10.0.100",
-        "contentHash": "uj9VuyvqylnNueJfU7u2PkI/hEMpZl8Wg9BXyI0eatNEldU5jDYPdwsM8aDL18+1oLovju25MiqOPaGRBnG72A=="
+        "requested": "[10.0.405, )",
+        "resolved": "10.0.405",
+        "contentHash": "MXqR3RL7WeKOYBpwgnDAzkVNwwbHHRF1SzywZrJ2aGCEni6XPD88DqbHoezjg1wPzPpdBEOXcVlClTaKk7FclQ=="
       },
       "Microsoft.SourceLink.GitHub": {
         "type": "Direct",
@@ -562,15 +562,15 @@
     "net8.0": {
       "Goodtocode.Assertion": {
         "type": "Direct",
-        "requested": "[1.1.28, )",
-        "resolved": "1.1.28",
-        "contentHash": "lxOS7QpfCM+QFCCrIuZOA1KVf2nVNldbrsSKFbBla2fL05JfzBdS3++D4399ztOPFZysO0d2cWt1ZrLxDU9WOg=="
+        "requested": "[1.2.20, )",
+        "resolved": "1.2.20",
+        "contentHash": "STsTAPG5ynXWxva0V4TRwfbCJztY+hZDu9btKRxwA4qYZU6vwYsMp+IWHubSG5bWsORBTwubobIMDoc1mHpGHw=="
       },
       "Microsoft.CodeAnalysis.NetAnalyzers": {
         "type": "Direct",
-        "requested": "[10.0.100, )",
-        "resolved": "10.0.100",
-        "contentHash": "uj9VuyvqylnNueJfU7u2PkI/hEMpZl8Wg9BXyI0eatNEldU5jDYPdwsM8aDL18+1oLovju25MiqOPaGRBnG72A=="
+        "requested": "[10.0.405, )",
+        "resolved": "10.0.405",
+        "contentHash": "MXqR3RL7WeKOYBpwgnDAzkVNwwbHHRF1SzywZrJ2aGCEni6XPD88DqbHoezjg1wPzPpdBEOXcVlClTaKk7FclQ=="
       },
       "Microsoft.SourceLink.GitHub": {
         "type": "Direct",

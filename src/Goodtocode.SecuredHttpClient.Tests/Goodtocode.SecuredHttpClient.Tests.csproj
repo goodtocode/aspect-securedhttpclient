@@ -10,8 +10,8 @@
     <TestingPlatformShowTestsFailure>true</TestingPlatformShowTestsFailure>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Goodtocode.Assertion" Version="1.1.28" />
     <PackageReference Include="MSTest" Version="4.5.3" />
+    <PackageReference Include="Goodtocode.Assertion" Version="1.2.20" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Goodtocode.SecuredHttpClient\Goodtocode.SecuredHttpClient.csproj" />
