@@ -86,7 +86,7 @@ public class AccessTokenProviderBaseTests
         Assert.AreEqual(1, provider.CallCount);
     }
 
-    private class TestTokenProvider : AccessTokenProviderBase
+    private sealed class TestTokenProvider : AccessTokenProviderBase
     {
         private int _callCount;
         protected override Task<string> GetNewAccessToken()
@@ -98,7 +98,7 @@ public class AccessTokenProviderBaseTests
         }
     }
 
-    private class ConfigurableTokenProvider : AccessTokenProviderBase
+    private sealed class ConfigurableTokenProvider : AccessTokenProviderBase
     {
         public int CallCount { get; private set; }
         public string NextToken { get; set; } = string.Empty;
